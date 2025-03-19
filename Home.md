@@ -1,4 +1,5 @@
-<center>테스트</center><br />
+<div style="text-align: right">테스트</div>
+<br />
 ---
 프로젝트 명
 "29CM UI 프로젝트"
