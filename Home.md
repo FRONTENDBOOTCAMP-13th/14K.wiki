@@ -1,13 +1,39 @@
-<div style="text-align: right">테스트</div>
+<div align="center" >💎 <b>프로젝트를 소개합니다!</b> 💎
 <br />
----
-프로젝트 명
-"29CM UI 프로젝트"
+<hr />
+<br />
+<b>🎓 프로젝트 명</b> <br/ >
+"29CM UI 프로젝트" <br/><br/>
 
-프로젝트 소개
-"온라인 패션 사이트인 29CM의 UI를 구현합니다."
+<b>📝 프로젝트 소개</b><br/>
+"온라인 패션 사이트인 29CM의 UI를 구현합니다."<br/>
 
-프로젝트 기간
-"2025.03.14 ~ 2025.03.25"
+<b>📅 프로젝트 기간</b><br/>
+"2025.03.14 ~ 2025.03.25"<br/>
 
-기술 스택 / 협업 툴
+<b>🛠️ 기술 스택 / 협업 툴</b> <br/>
+
+| 분류   | 툴 |
+|--------|----|
+| 언어   | ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)  |
+| 개발 환경 | ![VS Code](https://img.shields.io/badge/Visual%20Studio%20Code-007ACC?style=flat&logo=visual-studio-code&logoColor=white) ![Vite](https://img.shields.io/badge/Vite-646CFF?style=flat&logo=vite&logoColor=white) |
+| 협업   | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white) ![Discord](https://img.shields.io/badge/Discord-5865F2?style=flat&logo=discord&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-000000?style=flat&logo=notion&logoColor=white) |
+| 배포   | ![Netlify](https://img.shields.io/badge/Netlify-00C7B7?style=flat&logo=netlify&logoColor=white) |
+
+<br />
+<b>팀을 소개합니다!</b><br/>
+<hr/>
+팀명: <b>14K</b><br/>
+<br/>
+
+| 이미지   | 이미지  | 이미지  | 이미지 |
+|:---:|:---:|:---:|:---:|
+| 팀장 <br/> 김진섭| 김재현 | 문서인 | 유재희|
+| github 주소  |        |         |     |
+| 메일주소 |       |         |       |
+|     하고싶은말    |             |          |            |
+
+> **멋쟁이 사자처럼 프론트엔드 부트캠프 13기 UI 프로젝트 14팀 14K**
+>  
+> **Team Member** 김진섭 | 김재현 | 문서인 | 유재희
+
