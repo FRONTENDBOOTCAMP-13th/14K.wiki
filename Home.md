@@ -29,7 +29,7 @@
 | 이미지   | 이미지  | 이미지  | 이미지 |
 |:---:|:---:|:---:|:---:|
 | 팀장 <br/> 김진섭| 김재현 | 문서인 | 유재희|
-| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jinseob92)  |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jaehyun0620)    |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeIunm)     |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/yoo-jaehee)   |
+| [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jinseob92)  |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jaehyun0620)    |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeOinm)     |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/yoo-jaehee)   |
 | elso1234@naver.com |   zzz6451@naver.com    |   anatjdls0716@gmail.com      |   uujhee@gmail.com    |
 |    아자아자    |             |          |            |
 
