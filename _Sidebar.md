@@ -13,6 +13,34 @@
 9. **로컬 & 원격 브랜치 삭제** (`git branch -d 브랜치명` & `git push origin --delete 브랜치명`)
 10. **이슈 닫기** (PR이 병합되면 해당 이슈 닫기)
 
+
+## **개발 일정**
+📅 3.14 <br />
+-  컨벤션 작성 및 구현할 ui 정하기 <br />
+
+📅 3.17 ~ 3/19 <br />
+- 각종 Component 제작 <br />
+
+📅 3.19 ~ 3/21 <br />
+- best-page, my-page, shoppingbag-page, main-page 반응형 UI 구현 <br />
+- Component 조립 <br />
+
+📅 3.21 <br />
+- 1차 배포 테스트 <br />
+- 버그 및 문서 수정 <br />
+
+📅 3.24 <br />
+- 2차 배포 테스트 <br />
+- 문서 정리 <br />
+- 발표 준비 <br />
+
+📅 03.25 <br />
+- 프로젝트 발표 <br />
+
+
+
+# 컨벤션
+
 ## 📌 **Git Commit**
 
 
