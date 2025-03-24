@@ -44,8 +44,8 @@
 |    |    |    |    |    | 1  | 2  |
 | 3  | 4  | 5  | 6  | 7  | 8  | 9  |
 | 10 | 11 | 12 | 13 | [14](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-14-Daily-Scrum) | 15 | 16 |
-| 17 | 18 | 19 | 20 | 21 | 22 | 23 |
-| 24 | 25 | 26 | 27 | 28 | 29 | 30 |
+| [17](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-17-Daily-Scrum) | [18](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-18-Daily-Scrum) | [19](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-19-Daily-Scrum) | [20](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-20-Daily-Scrum) | [21](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-21-Daily-Scrum) | [22](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-22-Daily-Scrum) | 23 |
+| [24](https://github.com/FRONTENDBOOTCAMP-13th/14K/wiki/2025-03-24-Daily-Scrum) | 25 | 26 | 27 | 28 | 29 | 30 |
 | 31 |    |    |    |    |    |    |
 
 <br/>
