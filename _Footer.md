@@ -1,1 +1,1 @@
-![깃허브 공식 WIKI 문서](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
+[깃허브 공식 WIKI 문서](https://docs.github.com/en/communities/documenting-your-project-with-wikis/about-wikis)
