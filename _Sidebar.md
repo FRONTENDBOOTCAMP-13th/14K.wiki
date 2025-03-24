@@ -12,3 +12,29 @@
 8. **PR 병합 (Merge)** (리뷰 완료 후 `main` 브랜치에 병합)
 9. **로컬 & 원격 브랜치 삭제** (`git branch -d 브랜치명` & `git push origin --delete 브랜치명`)
 10. **이슈 닫기** (PR이 병합되면 해당 이슈 닫기)
+
+## Git Commit
+
+
+**커밋 메세지 + #이슈번호**
+
+- init: 초기 설정
+- feat: 기능 추가, 변경
+- remove : 파일이나 코드 삭제
+- fix: 버그, 오류 수정
+- docs: [readme.md](http://readme.md/), json 파일 등 수정, 라이브러리 설치 (문서 관련, 코드 수정 없음)
+- style: CSS 등 사용자 UI 디자인 변경 (제품 코드 수정 발생, 코드 형식, 정렬, 주석 등의 변경)
+- refactor: 코드 리팩토링
+- test: 테스트 코드 추가, 삭제, 변경 등 (코드 수정 없음, 테스트 코드에 관련된 모든 변경에 해당)
+- ci: npm 모듈 설치 등
+- chore: 패키지 매니저 설정할 경우, etc 등
+
+ex ) 어떤 파일을 삭제했을 때 
+
+remove : 로그인페이지 파일 삭제 #이슈번호
+
+## Git Branch
+
+**feat/구현한 페이지 명 or 기능/KJS KJH MSI YJH**
+
+ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/lion
