@@ -26,7 +26,7 @@
 팀명: <b>14K</b><br/>
 <br/>
 
-| <img src="https://github.com/user-attachments/assets/b5a452ae-f9c7-447a-b15d-00fec5267c96" style="width:400px; height:auto;">  | ![image](https://github.com/user-attachments/assets/b57f2f53-4ba7-4c9b-9f48-3c407222c99c) | ![image](https://github.com/user-attachments/assets/06ebacec-77db-4e9d-9061-6e3634ded7cb)  | ![image](https://github.com/user-attachments/assets/12e64a39-827c-4100-b412-6108c8e41530) |
+| ![image](https://github.com/user-attachments/assets/9c3dd507-df8a-4b06-9a0a-20e7c287549d) | ![image](https://github.com/user-attachments/assets/b57f2f53-4ba7-4c9b-9f48-3c407222c99c) | ![image](https://github.com/user-attachments/assets/06ebacec-77db-4e9d-9061-6e3634ded7cb)  | ![image](https://github.com/user-attachments/assets/12e64a39-827c-4100-b412-6108c8e41530) |
 |:---:|:---:|:---:|:---:|
 | 팀장 <br/> 김진섭| 김재현 | 문서인 | 유재희|
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jinseob92)  |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jaehyun0620)    |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeOinm)     |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/yoo-jaehee)   |
