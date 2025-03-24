@@ -21,5 +21,3 @@
 유재희 : shopping bag 페이지 구현
 
 김재현 : detail page 모바일 UI 구현
-
-- 해야 할 것
