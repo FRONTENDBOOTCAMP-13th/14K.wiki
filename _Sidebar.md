@@ -13,7 +13,7 @@
 9. **로컬 & 원격 브랜치 삭제** (`git branch -d 브랜치명` & `git push origin --delete 브랜치명`)
 10. **이슈 닫기** (PR이 병합되면 해당 이슈 닫기)
 
-## Git Commit
+## 📌 **Git Commit**
 
 
 **커밋 메세지 + #이슈번호**
@@ -33,13 +33,13 @@ ex ) 어떤 파일을 삭제했을 때
 
 remove : 로그인페이지 파일 삭제 #이슈번호
 
-## Git Branch
+## 📌 **Git Branch**
 
 **feat/구현한 페이지 명 or 기능/KJS KJH MSI YJH**
 
 ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/lion
 
-## 파일명 규칙
+## 📌 **파일명 규칙**
 
 
 
@@ -47,7 +47,7 @@ ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/lion
 - 단어 간 띄어쓰기 시 대시(-) 사용
 - 예시 : header-component.css
 
-## 이슈명
+## 📌 **이슈명**
 
 
 
