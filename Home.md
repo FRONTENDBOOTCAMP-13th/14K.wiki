@@ -26,7 +26,7 @@
 팀명: <b>14K</b><br/>
 <br/>
 
-| 이미지   | 이미지  | 이미지  | 이미지 |
+| ![image](https://github.com/user-attachments/assets/b5a452ae-f9c7-447a-b15d-00fec5267c96)   | 이미지  | 이미지  | 이미지 |
 |:---:|:---:|:---:|:---:|
 | 팀장 <br/> 김진섭| 김재현 | 문서인 | 유재희|
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jinseob92)  |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jaehyun0620)    |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeOinm)     |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/yoo-jaehee)   |
