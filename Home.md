@@ -31,7 +31,7 @@
 | 팀장 <br/> 김진섭| 김재현 | 문서인 | 유재희|
 | [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jinseob92)  |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/jaehyun0620)    |    [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/SeOinm)     |  [![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)](https://github.com/yoo-jaehee)   |
 | elso1234@naver.com |   zzz6451@naver.com    |   anatjdls0716@gmail.com      |   uujhee@gmail.com    |
-|    완벽한 결과보다는 프로젝트 경험이 나의 성장에 도움되기를 !!   |             |          |            |
+|    완벽한 결과보다는 프로젝트 경험이 나의 성장에 도움되기를 !!   |             |          |      능력 있는 팀원들과의 원활한 소통 덕분에 기분좋게 프로젝트를 진행할 수 있었습니다. 모두 감사해요 ! 😄      |
 
 <br/> 
 <br />
