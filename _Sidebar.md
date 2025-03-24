@@ -25,7 +25,7 @@
 - best-page, my-page, shoppingbag-page, main-page 반응형 UI 구현 <br />
 - Component 조립 <br />
 
-📅 3.21 <br />
+📅 3.21 ~ 3.23<br />
 - 1차 배포 테스트 <br />
 - 버그 및 문서 수정 <br />
 
