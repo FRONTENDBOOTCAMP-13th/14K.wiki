@@ -38,3 +38,19 @@ remove : 로그인페이지 파일 삭제 #이슈번호
 **feat/구현한 페이지 명 or 기능/KJS KJH MSI YJH**
 
 ex ) 사자가 로그인페이지를 만드는 브랜치 : feature/login/lion
+
+## 파일명 규칙
+
+
+
+- 소문자 사용
+- 단어 간 띄어쓰기 시 대시(-) 사용
+- 예시 : header-component.css
+
+## 이슈명
+
+
+
+자기가 만든 브런치/구현한 내용/이름 이니셜
+
+ex) feat/login/로그인 컴포넌트 코드 수정/MSI
